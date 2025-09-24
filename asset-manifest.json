@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/To-do-app-react/static/css/main.60f71b16.css",
+    "main.js": "/To-do-app-react/static/js/main.a5ff6649.js",
+    "static/js/453.8d371e8c.chunk.js": "/To-do-app-react/static/js/453.8d371e8c.chunk.js",
+    "static/media/backgroundImg.jpg": "/To-do-app-react/static/media/backgroundImg.ae85c3d74d61e9f439ba.jpg",
+    "static/media/PlayfairDisplay-Medium.ttf": "/To-do-app-react/static/media/PlayfairDisplay-Medium.cade9315ebfae594053c.ttf",
+    "static/media/PlayfairDisplay-Bold.ttf": "/To-do-app-react/static/media/PlayfairDisplay-Bold.2150ca0ec2d023eb4057.ttf",
+    "index.html": "/To-do-app-react/index.html",
+    "main.60f71b16.css.map": "/To-do-app-react/static/css/main.60f71b16.css.map",
+    "main.a5ff6649.js.map": "/To-do-app-react/static/js/main.a5ff6649.js.map",
+    "453.8d371e8c.chunk.js.map": "/To-do-app-react/static/js/453.8d371e8c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.60f71b16.css",
+    "static/js/main.a5ff6649.js"
+  ]
+}
